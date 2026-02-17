@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Homemade+Apple&family=Patrick+Hand&family=Kalam:wght@400;700&family=Satisfy&family=Indie+Flower&display=swap');
+@import "tailwindcss";
+
+/* Print styles */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f0e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4a574;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a08050;
+}
+
+/* Handwritten font fallbacks */
+.caveat {
+  font-family: 'Caveat', cursive;
+}
+
+.homemade-apple {
+  font-family: 'Homemade Apple', cursive;
+}
+
+.patrick-hand {
+  font-family: 'Patrick Hand', cursive;
+}
+
+.kalam {
+  font-family: 'Kalam', cursive;
+}
+
+.satisfy {
+  font-family: 'Satisfy', cursive;
+}
+
+.indie-flower {
+  font-family: 'Indie Flower', cursive;
+}
